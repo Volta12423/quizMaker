@@ -14,11 +14,10 @@ public class quiz{
 			//take a quiz
 		}
 		ArrayList<question> quizList  = new ArrayList<question>();
-	public void makeQuiz(){
+	public void makeQuiz(quizList){
 		Scanner ui = new Scanner(System.in);
 		System.out.print("How many questions would you like your quiz to have: ")
 		int numQuest = ui.nextInt();
-		
 		for(int i = 0;i > numQuest;i++){
 			
 		}
