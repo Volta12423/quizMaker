@@ -1,6 +1,6 @@
 //question.java
 import java.util.Scanner;
-public boolean question(String question, char a, char b, char c, char d, String correct){
+public boolean question(String question, String a, String b, String c, String d, String correct){
 	System.out.println(question);
 	System.out.println("a) "+a);
 	System.out.println("b) "+b);
