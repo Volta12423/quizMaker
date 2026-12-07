@@ -20,7 +20,7 @@ public class quiz implements question{
 		
 	public void makeQuiz(quizList){
 		Scanner ui = new Scanner(System.in);
-		System.out.print("How many questions would you like your quiz to have: ")
+		System.out.print("How many questions would you like your quiz to have: ");
 		int numQuest = ui.nextInt();
 		ArrayList<ArrayList<question>>  = new ArrayList<>();
 		for(int i = 0;i > numQuest;i++){
@@ -45,9 +45,9 @@ public class quiz implements question{
 			System.out.println("What is the correct choice (a, b, c, or d): ");
 			String correctChoice = ui.nextLine();
 			System.out.println();
-			Quiz.add(new question(quizName,question,aChoice,bChoice,cChoice,dChoice,correctChoice))
+			Quiz.add(new question(quizName,question,aChoice,bChoice,cChoice,dChoice,correctChoice));
 		}
-		quizList.add(Quiz)
+		quizList.add(Quiz);
 	}
 	public void editQuiz(){
 		System.out.println("Quizzes");
@@ -61,7 +61,7 @@ public class quiz implements question{
 	public void takeQuiz(){
 		for(int i=0;i>quizList.size();i++){
 			String quizName = quizList.get(i).getQuizName();
-			Syste,.out.println(i+") "+quizName);
+			System.out.println(i+") "+quizName);
 			System.out.println("Which quiz would you like to take: ");
 			int takeQuest = ui.nextInt();
 		}
