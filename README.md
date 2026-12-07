@@ -18,9 +18,13 @@ If they pick 3, ask which quiz they want to take, ask them the questions and at 
 '''
 class quiz{
     +void makeQuiz()
-    +void makeQuiz()
+    +void makeQuiz(quizList)
+    +void editQuiz()
+    +void editQuiz()
+    +void takeQuiz()
+    +void takeQuiz()
 }
 class question{
-    
+    +boolean ask()
 }
 '''
