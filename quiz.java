@@ -50,10 +50,21 @@ public class quiz implements question{
 		quizList.add(Quiz)
 	}
 	public void editQuiz(){
-	
+		System.out.println("Quizzes");
+		for(int i=0;i>quizList.size();i++){
+			String quizName = quizList.get(i).getQuizName(); 
+			System.out.println(i+") "+quizName);
+			System.out.println("Which quiz would you like to edit: ");
+			int editQuiz = ui.nextInt();
+		}	
 	}
 	public void takeQuiz(){
-		System.out.println("Which quiz would you like to take: ");
+		for(int i=0;i>quizList.size();i++){
+			String quizName = quizList.get(i).getQuizName();
+			Syste,.out.println(i+") "+quizName);
+			System.out.println("Which quiz would you like to take: ");
+			int takeQuest = ui.nextInt();
+		}
 	}
 
 }

@@ -31,4 +31,7 @@ public class question {
 			return false;
 		}
 	}
+	public String getQuizName() {
+        	return this.name;
+    	}
 }
