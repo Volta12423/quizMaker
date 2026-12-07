@@ -1,7 +1,7 @@
 //quiz.java
 import java.util.Scanner;
 import java.util.ArrayList;
-public class quiz{
+public class quiz implements question{
 	public static void main(String args[]){
 		Scanner ui = new Scanner(System.in);
 		System.out.print("Would you like to make a quiz (1), edit a quiz (2), or take a quiz (3): ");
@@ -24,6 +24,9 @@ public class quiz{
 		int numQuest = ui.nextInt();
 		ArrayList<ArrayList<question>>  = new ArrayList<>();
 		for(int i = 0;i > numQuest;i++){
+			System.out.println("Whats the name of this quiz: ");
+			String quizName = ui.nextLine();
+			System.out.println();
 			System.out.print("What is the question: ");
 			String quest = ui.nextLine();
 			System.out.println();
@@ -42,14 +45,15 @@ public class quiz{
 			System.out.println("What is the correct choice (a, b, c, or d): ");
 			String correctChoice = ui.nextLine();
 			System.out.println();
-			Quiz.add(new question(question,aChoice,bChoice,cChoice,dChoice,correctChoice))
+			Quiz.add(new question(quizName,question,aChoice,bChoice,cChoice,dChoice,correctChoice))
 		}
+		quizList.add(Quiz)
 	}
 	public void editQuiz(){
 	
 	}
 	public void takeQuiz(){
-	
+		System.out.println("Which quiz would you like to take: ");
 	}
 
 }

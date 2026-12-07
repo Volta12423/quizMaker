@@ -1,13 +1,16 @@
 //question.java
 import java.util.Scanner;
 public class question {
+	String quizName;
 	String quest;
 	String a;
 	String b;
 	String c;
 	String d;
 	String correct;
-	public Student(String quest, String a, String b, String c, String d, String correct){
+	public Student(String quizName, String quest, String a, String b, String c, String d, String correct){
+		this.quizName = quizName;
+		this.quest = quest;
 		this.a = a;
 		this.b = b;
 		this.c = c;
